@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.2.2-alpha.2
+## 0.2.2-alpha.3
 
-- Extracted the plugin into the standalone `Algovate/dsh-memory` repository.
+- Extracted the plugin into the standalone `@algovate/dsh-memory` repository.
 - Added Chinese Han-character recall matching and cross-session verification.
 - Added GitHub Actions CI and npm provenance publishing workflow.
 

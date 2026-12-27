@@ -1,7 +1,7 @@
 {
-  "name": "@deepseek-ai/dsh-memory",
+  "name": "@algovate/dsh-memory",
   "description": "Cross-session memory capability for DeepSeek Harness",
-  "version": "0.2.2-alpha.2",
+  "version": "0.2.2-alpha.3",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/types/index.d.ts",

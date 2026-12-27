@@ -1,8 +1,8 @@
-# Phase 1 skeleton for @deepseek-ai/dsh-memory.
+# Phase 1 skeleton for @algovate/dsh-memory.
 # Install the package into the dsh plugin resolution environment first.
 - insert:
     - id: dsh-memory
-      name: '@deepseek-ai/dsh-memory'
+      name: '@algovate/dsh-memory'
       config:
         enabled: true
         autoCapture: true

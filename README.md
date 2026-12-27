@@ -1,4 +1,4 @@
-# @deepseek-ai/dsh-memory
+# @algovate/dsh-memory
 
 独立的 DeepSeek Harness 长期记忆插件。插件提供 `ctx.memory` capability、SQLite 持久化、真实记忆 CRUD、自动候选提取、整理、跨会话召回、来源追溯、管理命令、管理 UI、子代理权限、任务/PR 关联和 SDK 接口。
 
@@ -22,7 +22,7 @@
 ```yaml
 - insert:
     - id: dsh-memory
-      name: '@deepseek-ai/dsh-memory'
+      name: '@algovate/dsh-memory'
       config:
         enabled: true
         autoCapture: true
@@ -64,6 +64,6 @@ MIT License
 
 Every push to `master` and every pull request runs the standalone core type check, SQLite tests, and npm package-content validation in GitHub Actions.
 
-Version tags matching `v*.*.*` trigger `.github/workflows/npm-publish.yml`. The workflow uses npm provenance through GitHub OIDC. Before the first release, configure npm Trusted Publishing for package `@deepseek-ai/dsh-memory` with this repository, workflow file, and the `npm-release` environment. No long-lived npm token is stored in GitHub Actions.
+Version tags matching `v*.*.*` trigger `.github/workflows/npm-publish.yml`. The workflow uses npm provenance through GitHub OIDC. Before the first release, configure npm Trusted Publishing for package `@algovate/dsh-memory` with this repository, workflow file, and the `npm-release` environment. No long-lived npm token is stored in GitHub Actions.
 
 The published `dist` bundle is produced and verified in the DSH host build. The public repository keeps the verified bundle because host peer packages are not available from the public npm registry.
