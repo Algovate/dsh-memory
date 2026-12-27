@@ -45,5 +45,9 @@
     "@types/node": "^24.0.0",
     "typescript": "^5.9.3",
     "vitest": "^4.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Algovate/dsh-memory.git"
   }
 }
