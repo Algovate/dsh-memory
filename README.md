@@ -59,3 +59,11 @@ pnpm pack
 - `examples/` profile patch 示例
 
 MIT License
+
+## CI and npm release
+
+Every push to `master` and every pull request runs the standalone core type check, SQLite tests, and npm package-content validation in GitHub Actions.
+
+Version tags matching `v*.*.*` trigger `.github/workflows/npm-publish.yml`. The workflow uses npm provenance through GitHub OIDC. Before the first release, configure npm Trusted Publishing for package `@deepseek-ai/dsh-memory` with this repository, workflow file, and the `npm-release` environment. No long-lived npm token is stored in GitHub Actions.
+
+The published `dist` bundle is produced and verified in the DSH host build. The public repository keeps the verified bundle because host peer packages are not available from the public npm registry.

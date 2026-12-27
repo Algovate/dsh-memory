@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/types.ts",
+    "src/repository.ts",
+    "src/extractor.ts",
+    "src/brief.ts",
+    "src/curator.ts",
+    "src/retrieval.ts"
+  ]
+}
