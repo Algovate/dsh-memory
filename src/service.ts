@@ -2,12 +2,12 @@ import { mkdirSync } from 'node:fs'
 import { createUserMessage } from '@deepseek-ai/dsh-llm'
 import { dirname, join } from 'node:path'
 import { Service, type Context } from '@deepseek-ai/cordis'
-import { MemoryRepository } from './repository.ts'
-import { buildMemoryBrief } from './brief.ts'
-import { curateMemories, type CurationReport } from './curator.ts'
-import { extractMemoryCandidates } from './extractor.ts'
-import { registerMemoryCommand } from './commands.ts'
-import { HybridRetriever, type MemoryVectorProvider } from './retrieval.ts'
+import { MemoryRepository } from './repository.js'
+import { buildMemoryBrief } from './brief.js'
+import { curateMemories, type CurationReport } from './curator.js'
+import { extractMemoryCandidates } from './extractor.js'
+import { registerMemoryCommand } from './commands.js'
+import { HybridRetriever, type MemoryVectorProvider } from './retrieval.js'
 import type {
   MemoryQuery,
   MemoryRecord,
@@ -21,8 +21,8 @@ import type {
   MemoryPermissionsConfig,
   MemoryPermissionRule,
   MemoryTaskRef,
-} from './types.ts'
-import type { MemoryFilter, MemoryPatch, ImportReport } from './repository.ts'
+} from './types.js'
+import type { MemoryFilter, MemoryPatch, ImportReport } from './repository.js'
 
 export interface MemoryConfig {
   enabled?: boolean

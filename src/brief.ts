@@ -1,4 +1,4 @@
-import type { MemoryRecord } from './types.ts'
+import type { MemoryRecord } from './types.js'
 
 export function buildMemoryBrief(records: readonly MemoryRecord[], maxTokens = 2000): string {
   if (records.length === 0 || maxTokens <= 0) return ''

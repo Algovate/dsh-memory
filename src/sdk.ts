@@ -1,5 +1,5 @@
-import type { MemoryService } from './service.ts'
-import type { MemoryActor, MemoryQuery, MemorySettingsPatch, MemoryTaskRef, MemoryWriteInput } from './types.ts'
+import type { MemoryService } from './service.js'
+import type { MemoryActor, MemoryQuery, MemorySettingsPatch, MemoryTaskRef, MemoryWriteInput } from './types.js'
 
 export interface MemorySdkRequest {
   id: string | number

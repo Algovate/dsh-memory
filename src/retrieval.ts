@@ -1,4 +1,4 @@
-import type { MemoryRecord } from './types.ts'
+import type { MemoryRecord } from './types.js'
 
 export interface MemoryVectorProvider {
   embed(text: string): Promise<readonly number[]>

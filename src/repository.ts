@@ -14,7 +14,7 @@ import type {
   MemoryWriteInput,
   MemoryExplanation,
   MemoryTaskRef,
-} from './types.ts'
+} from './types.js'
 
 export interface MemoryPatch {
   content?: string

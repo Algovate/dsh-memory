@@ -1,6 +1,6 @@
 import type { Context } from '@deepseek-ai/cordis'
-import type { MemoryService } from './service.ts'
-import type { MemoryRecord } from './types.ts'
+import type { MemoryService } from './service.js'
+import type { MemoryRecord } from './types.js'
 
 export interface MemoryCommandResult {
   kind: 'success' | 'error'

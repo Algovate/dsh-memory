@@ -1,6 +1,6 @@
-import type { MemoryFilter, MemoryPatch } from './repository.ts'
-import type { MemoryService } from './service.ts'
-import type { MemoryExplanation, MemoryRecord } from './types.ts'
+import type { MemoryFilter, MemoryPatch } from './repository.js'
+import type { MemoryService } from './service.js'
+import type { MemoryExplanation, MemoryRecord } from './types.js'
 
 export interface MemoryUiSnapshot {
   records: MemoryRecord[]

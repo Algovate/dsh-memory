@@ -1,4 +1,4 @@
-import type { MemoryUiSnapshot } from './ui.ts'
+import type { MemoryUiSnapshot } from './ui.js'
 
 /** Render a dependency-free management page that a dsh client adapter can mount. */
 export function renderMemoryPage(snapshot: MemoryUiSnapshot): string {

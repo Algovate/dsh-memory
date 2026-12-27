@@ -1,4 +1,4 @@
-import type { MemorySource, MemoryType, MemoryScope, MemoryWriteInput } from './types.ts'
+import type { MemorySource, MemoryType, MemoryScope, MemoryWriteInput } from './types.js'
 
 export interface MemoryCandidate extends MemoryWriteInput {
   source: MemorySource

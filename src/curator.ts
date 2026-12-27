@@ -1,6 +1,6 @@
-import type { MemoryRecord, MemoryScope, MemoryType } from './types.ts'
-import type { MemoryPatch } from './repository.ts'
-import { MemoryRepository } from './repository.ts'
+import type { MemoryRecord, MemoryScope, MemoryType } from './types.js'
+import type { MemoryPatch } from './repository.js'
+import { MemoryRepository } from './repository.js'
 
 export interface CurationReport {
   scanned: number
