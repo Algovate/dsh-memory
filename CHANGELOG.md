@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2-alpha.2
+
+- Extracted the plugin into the standalone `Algovate/dsh-memory` repository.
+- Added Chinese Han-character recall matching and cross-session verification.
+- Added GitHub Actions CI and npm provenance publishing workflow.
+
 ## 0.1.0-beta.1
 
 - Added Cordis `ctx.memory` service.

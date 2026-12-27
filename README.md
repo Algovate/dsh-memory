@@ -43,13 +43,13 @@
 ## 本地开发
 
 ```bash
-pnpm install
-pnpm typecheck
-pnpm test
-pnpm pack
+npm ci --legacy-peer-deps
+npm run typecheck
+npm test
+npm run package:check
 ```
 
-由于 DSH host packages 可能只在主仓库或私有 registry 中提供，独立仓库的类型检查和集成测试需要把这些 peer packages 接入当前开发环境。主仓库中的 profile E2E 会覆盖 Desktop/Web 加载。
+由于 DSH host packages 可能只在主仓库或私有 registry 中提供，独立仓库的 `typecheck` 只覆盖不依赖 host 的核心存储和检索模块。完整宿主编译与 Desktop/Web profile E2E 仍在 DSH 主仓库执行。
 
 ## 目录
 

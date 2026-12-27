@@ -2,10 +2,10 @@
 
 ## Package
 
-- Node.js `>=22.5.0` because the package uses `node:sqlite`.
+- Node.js `>=24.9.0` because the package uses `node:sqlite`.
 - Run `npm test`, `npm run typecheck` and `npm run build`.
-- Run `npm pack --dry-run` and confirm only `dist`, `src`, README, changelog and license files are included.
-- Publish with an explicit beta tag such as `npm publish --tag beta`.
+- Run `npm run package:check` and confirm the package contains the verified `dist/index.js`, declaration files, README, changelog, license, docs and examples.
+- Push a semantic version tag such as `v0.2.2-alpha.2`. GitHub Actions publishes with npm provenance after Trusted Publishing is configured.
 
 ## Runtime safety
 

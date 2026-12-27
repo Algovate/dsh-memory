@@ -31,5 +31,7 @@ jobs:
         run: npm run typecheck
       - name: Run tests
         run: npm test
+      - name: Verify distribution artifacts
+        run: npm run build
       - name: Validate package contents
         run: npm run package:check
