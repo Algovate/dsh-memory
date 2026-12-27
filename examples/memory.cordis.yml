@@ -1,0 +1,11 @@
+# Phase 1 skeleton for @deepseek-ai/dsh-memory.
+# Install the package into the dsh plugin resolution environment first.
+- insert:
+    - id: dsh-memory
+      name: '@deepseek-ai/dsh-memory'
+      config:
+        enabled: true
+        autoCapture: true
+        autoCurate: true
+        autoInject: true
+        maxBriefTokens: 2000

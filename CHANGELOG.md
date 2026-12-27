@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0-beta.1
+
+- Added Cordis `ctx.memory` service.
+- Added SQLite CRUD, export/import, backup and repair commands.
+- Added explicit memory extraction, curation and cross-session briefs.
+- Added management commands, UI data controller and provenance inspection.
+- Added subagent permissions and Task/Issue/PR associations.
+- Added transport-neutral SDK server and client.
+- Added optional vector provider and hybrid retrieval.
